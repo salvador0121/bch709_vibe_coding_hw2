@@ -1,0 +1,6 @@
+name: bch709_hw2
+channels:
+  - conda-forge
+dependencies:
+  - r-base>=4.0
+  - r-pheatmap
